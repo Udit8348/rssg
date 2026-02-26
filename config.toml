@@ -1,0 +1,5 @@
+title = "Hallo"
+description = "something"
+# If hosting at username.github.io/repo-name, set base_url = "/repo-name"
+# If hosting at username.github.io, leave it empty
+base_url = ""

@@ -1,0 +1,16 @@
+[package]
+name = "rssg"
+version = "0.1.0"
+edition = "2024"
+description = "A minimal static site generator - drop .md files, get a website"
+
+[[bin]]
+name = "rssg"
+path = "src/main.rs"
+
+[dependencies]
+pulldown-cmark = "0.11"
+walkdir = "2"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+chrono = { version = "0.4", features = ["serde"] }
